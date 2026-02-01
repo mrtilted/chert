@@ -1,0 +1,5 @@
+{
+  "name": "chert-chat",
+  "private": true,
+  "workspaces": ["server", "client", "admin"]
+}
